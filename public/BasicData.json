@@ -57,6 +57,11 @@
           "name": "React",
           "class": "fa-brands fa-react",
           "level": "60"
+        },
+        {
+            "name": "SQL",
+            "class": "fa-brand fa-sql"
+            "level": "70"
         }
       ]
     }
