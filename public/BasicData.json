@@ -60,7 +60,7 @@
         },
         {
             "name": "SQL",
-            "class": "fa-brand fa-sql"
+            "class": "fa-brand fa-sql",
             "level": "70"
         }
       ]
